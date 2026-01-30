@@ -1,0 +1,118 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+
+}
+
+.navbar{
+    background-color: aqua;
+    color: rgb(69, 105, 105);
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(100px , 1fr));
+    grid-template-rows: auto;
+   
+
+   
+    
+}
+
+
+
+
+#grey{
+
+padding: 15px 30px 15px 30px;
+display: inline-block;
+background: grey;
+border-radius: 13px;
+color: white;
+font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+cursor: pointer;
+border: 1px solid black;
+}
+#red{
+
+padding: 15px 30px 15px 30px;
+display: inline-block;
+background: rgb(161, 4, 4);
+border-radius: 13px;
+color: white;
+font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+cursor: pointer;
+border: 1px solid black;
+}
+#blue{
+
+padding: 15px 30px 15px 30px;
+display: inline-block;
+background: rgb(38, 4, 161);
+border-radius: 13px;
+color: white;
+font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+cursor: pointer;
+border: 1px solid black;
+}
+#green{
+
+padding: 15px 30px 15px 30px;
+display: inline-block;
+background: rgb(0, 173, 14);
+border-radius: 13px;
+color: white;
+font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+cursor: pointer;
+border: 1px solid black;
+}
+
+
+
+.home-icon{
+   cursor: pointer; 
+  justify-self: center;
+   align-self: center;
+  
+}
+.heading{
+    align-self: center;
+    justify-self: center;
+    margin: 0 auto;
+    font-size: clamp(1.5rem, 2vw, 2rem);
+   
+}
+.buttons{
+    display: flex;
+     flex-direction: column;
+
+     justify-content: center;
+     align-items: center;
+     gap: 30px;
+        
+
+    
+}
+body{
+    display: grid;
+    grid-template-rows: auto 1fr;
+    grid-template-columns: auto;
+    height: 100vh;
+
+}
+.text{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif
+    ;
+     font-size: clamp(1.5rem, 2vw, 2rem);
+
+    
+    
+}
+.lasttext{
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 120px;
+    line-height: 25px
+}
+
